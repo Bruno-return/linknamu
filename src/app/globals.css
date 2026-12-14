@@ -1,7 +1,19 @@
 @import "tailwindcss";
 
+@theme {
+  --font-sans: "Pretendard Variable", Pretendard, -apple-system, "Malgun Gothic", sans-serif;
+  /* 글자 색: 따뜻한 갈색 계열 */
+  --color-ink: #2b211c;
+  --color-ink-soft: #7a6357;
+}
+
 body {
-  color: #0f172a;
-  background: linear-gradient(160deg, #f8fafc, #e0f2fe) fixed;
-  font-family: "Pretendard", -apple-system, "Malgun Gothic", sans-serif;
+  color: var(--color-ink);
+  /* 크림색 → 연한 살구색. 은은한 빛 번짐이 있어야 유리 느낌이 살아납니다 */
+  background:
+    radial-gradient(32rem 32rem at 15% 20%, rgb(255 255 255 / 0.9), transparent 70%),
+    radial-gradient(30rem 30rem at 85% 75%, rgb(255 176 136 / 0.45), transparent 70%),
+    linear-gradient(165deg, #fffaf0 0%, #ffeadb 55%, #ffd8c2 100%);
+  background-attachment: fixed;
+  word-break: keep-all;
 }

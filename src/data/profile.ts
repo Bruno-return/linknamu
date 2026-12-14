@@ -13,15 +13,14 @@ export type LinkItem = {
   url: string;
 };
 
-// 아래는 모두 보여주기용 더미 값입니다. 진짜 내용으로 바꿔 주세요.
 export const profile: Profile = {
   name: "Bruno",
-  intro: "Amateur Tennis player",
-  photo: "/profile.svg",
+  intro: "Amateur Tennis PlayerㅣJakarta",
+  photo: "/profile2.jpg",
 };
 
 export const links: LinkItem[] = [
-  { id: "github", title: "GitHub", url: "https://example.com/github" },
-  { id: "linkedin", title: "LinkedIn", url: "https://example.com/linkedin" },
-  { id: "blog", title: "Blog", url: "https://example.com/blog" },
+  { id: "github", title: "🐙 GitHub", url: "https://github.com/Bruno-return" },
+  { id: "blog", title: "✨ Blog", url: "https://bruno-return.github.io/my-blog/#/" },
+  { id: "instagram", title: "🎥 Instagram", url: "https://www.instagram.com/why_bruno/" },
 ];
